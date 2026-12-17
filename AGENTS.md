@@ -11,7 +11,7 @@ The website for HyDesign, a family signwriting, signage and printing business in
 - `src/content/media.ts`: turns the photo and video files into URLs and sizes.
 - `src/assets/photos`: the site's photos, named after the camera file. `src/assets/videos`: short silent clips, each with a JPEG poster of the same name.
 - `src/lib`: `*.functions.ts` are server functions, `*.server.ts` hold credentials and external calls (contact email, Instagram, Shopify), the rest are shared helpers. `src/server/env.ts` reads Worker bindings.
-- `wrangler.toml`: every Worker setting, for production at the top level and for previews in the `previews` block. The dashboard holds only secrets and the Workers Builds settings.
+- `cloudflare.config.ts`: every Worker setting, with preview bindings selected by `isPreview`. The dashboard holds only secrets and the Workers Builds settings.
 
 ## Contracts
 
@@ -19,7 +19,7 @@ The website for HyDesign, a family signwriting, signage and printing business in
 - Photos are the camera's own files. JPEGs are never re-encoded and HEIC is converted once. Reframing happens in Photos; layouts crop into fixed 4:3 or 3:4 boxes.
 - The repo is public, so committed photos carry no GPS.
 - Cloudflare resizes photos at request time through `/cdn-cgi/image/`. Builds never process images.
-- Instagram, Turnstile and the Shopify shop switch on only when their Worker variables are set. Previews take test values and mock.shop from the `previews` block in `wrangler.toml`.
+- Instagram, Turnstile and the Shopify shop switch on only when their Worker variables are set. Previews take test values and mock.shop from the `isPreview` branch in `cloudflare.config.ts`.
 - A public page builds its `head` with `seo()` and has an entry in `src/content/public-routes.ts`.
 
 ## Baseline

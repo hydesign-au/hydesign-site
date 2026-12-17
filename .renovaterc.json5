@@ -4,7 +4,7 @@
   postUpdateOptions: ["pnpmDedupe"],
   packageRules: [
     {
-      description: "The Vite plugin requires the wrangler from its own release",
+      description: "Keep the Cloudflare CLI and Vite plugin together",
       matchSourceUrls: ["https://github.com/cloudflare/workers-sdk"],
       groupName: "workers-sdk monorepo",
     },

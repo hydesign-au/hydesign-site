@@ -2,6 +2,7 @@ export default {
   ignorePatterns: [
     "node_modules/**",
     "dist/**",
+    ".cloudflare/**",
     ".output/**",
     ".tanstack/**",
     "src/routeTree.gen.ts",
