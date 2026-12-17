@@ -1,10 +1,5 @@
 {
   "printWidth": 100,
   "sortImports": true,
-  "ignorePatterns": [
-    "src/routeTree.gen.ts",
-    "**/worker-configuration.d.ts",
-    ".mise/locks/",
-    "pnpm-lock.yaml"
-  ]
+  "ignorePatterns": ["src/routeTree.gen.ts", ".cloudflare/", ".mise/locks/", "pnpm-lock.yaml"]
 }
