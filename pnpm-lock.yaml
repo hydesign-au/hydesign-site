@@ -262,8 +262,8 @@ importers:
         specifier: ^1.1.0
         version: 1.1.0(@types/node@26.6.12)
       exiftool-vendored:
-        specifier: ^39.5.0
-        version: 39.5.0
+        specifier: ^39.6.0
+        version: 39.6.0
       image-size:
         specifier: ^2.4.0
         version: 2.4.0
@@ -2501,17 +2501,17 @@ packages:
     resolution: {integrity: sha512-9Be3ZoN4LmYR90tUoVu2te2BsbzHfhJyfEiAVfz7N5/zv+jduIfLrV2xdQXOHbaD6KgpGdO9PRPM1Y4Q9QkPkA==}
     engines: {node: ^18.19.0 || >=20.5.0}
 
-  exiftool-vendored.exe@13.65.0:
-    resolution: {integrity: sha512-IrqZg5Du0v+VO/1UIfHp0FEBfM6KsPrkPdnjL0+pTEsBUXXI8ahKDkUtfFCQev91b5et/syeKSpqL8O0mfa9rA==}
+  exiftool-vendored.exe@13.69.0:
+    resolution: {integrity: sha512-grPgFOqR9pcwnuTNiokY2GNbK3hpxzkSRv4VB0EGngqpgn/6L+KweGHSz70fTsPYsbBsxyhz9GklMg1UKe/Z5g==}
     os: [win32]
 
-  exiftool-vendored.pl@13.65.0:
-    resolution: {integrity: sha512-EtW2o8ZoysjzHdk/Ag9d1zmuUuHD7YOjB+s30VUpq8PXdCuMZ7iKUJN5eqhOETfUhu3naIhbsvdeT58CTz0LdQ==}
+  exiftool-vendored.pl@13.69.0:
+    resolution: {integrity: sha512-tCbhL4cDt2PcYOmuXb0QX+njNNALqKECpMe4o+HhtV6KY7aCSvOyeb3rGpglXi9BSJeuMb7dTkKeER4twShAnw==}
     os: ['!win32']
     hasBin: true
 
-  exiftool-vendored@39.5.0:
-    resolution: {integrity: sha512-7gg7Noh0/gFM7mvbaKLYohfoBfRP6rH97qNpevRMNPfEbT4rkA30MYXcVKzI32Pq1MlDlDhaN//ZMDkqYxYmCQ==}
+  exiftool-vendored@39.6.0:
+    resolution: {integrity: sha512-qM3cGibHvxz41ogjeGrvFOUCAm8yKjjWigMHX8AFJampPGEWO+I1kOQxLuumBU4yr2en/j3gc+DlHVVSrK/fog==}
     engines: {node: '>=22'}
 
   exsolve@1.2.0:
@@ -6192,13 +6192,13 @@ snapshots:
       strip-final-newline: 4.0.0
       yoctocolors: 2.2.0
 
-  exiftool-vendored.exe@13.65.0:
+  exiftool-vendored.exe@13.69.0:
     optional: true
 
-  exiftool-vendored.pl@13.65.0:
+  exiftool-vendored.pl@13.69.0:
     optional: true
 
-  exiftool-vendored@39.5.0:
+  exiftool-vendored@39.6.0:
     dependencies:
       '@photostructure/tz-lookup': 11.8.0
       '@types/luxon': 3.7.6
@@ -6206,8 +6206,8 @@ snapshots:
       he: 1.2.0
       luxon: 3.7.2
     optionalDependencies:
-      exiftool-vendored.exe: 13.65.0
-      exiftool-vendored.pl: 13.65.0
+      exiftool-vendored.exe: 13.69.0
+      exiftool-vendored.pl: 13.69.0
 
   exsolve@1.2.0: {}
 
